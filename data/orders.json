@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "userId": 1,
+    "productId": 2,
+    "quantity": 3,
+    "name": "Add your name in the body"
+  }
+]

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Express Store Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div id="navbar"></div>
+
+    <section class="container mt-5">
+        <h1 class="text-center fw-bold mb-4">🛒 Welcome to Express Store</h1>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="dashboard-card bg-primary text-white">
+                    <h3>👥 Users</h3>
+                    <p>Manage customer data</p>
+                    <a href="/users" class="btn btn-light">View Users</a>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="dashboard-card bg-success text-white">
+                    <h3>📦 Products</h3>
+                    <p>Manage products you sell</p>
+                    <a href="/products" class="btn btn-light">View Products</a>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="dashboard-card bg-warning">
+                    <h3>📜 Orders</h3>
+                    <p>View order history</p>
+                    <a href="/orders" class="btn btn-dark">View Orders</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+</body>
+
+</html>
